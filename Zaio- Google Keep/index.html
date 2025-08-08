@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="icon" href="assets/3336943_google keep_keep_icon.png">
+    <title>Google Keep</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="left-section">
+            <button class="icon-button menu">
+                <i class="material-icons">menu</i>
+            </button>
+            <div class="logo">
+                <img src="https://www.gstatic.com/images/branding/product/1x/keep_2020q4_48dp.png" alt="Keep Logo">
+                <span class="navtext">Keep</span>
+            </div>
+        </div>
+        
+        <div class="middle-section">
+            <div class="search-container">
+                <button class="search-button">
+                    <i class="material-icons">search</i>
+                </button>
+                <input type="text" placeholder="Search" class="search-input">
+            </div>
+        </div>
+        
+        <div class="right-section">
+            <button class="icon-button"><i class="material-icons">refresh</i></button>
+            <button class="icon-button"><i class="material-icons">view_agenda</i></button>
+            <button class="icon-button"><i class="material-icons">settings</i></button>
+            <button class="icon-button"><i class="material-icons">apps</i></button>
+            <button class="icon-button"><i class="material-icons">account_circle</i></button>
+        </div>
+    </nav>
+
+    <div class="sidebar">
+        <div class="menu-item active">
+            <i class="material-icons">lightbulb</i>
+            <span>Notes</span>
+        </div>
+        <div class="menu-item">
+            <i class="material-icons">notifications</i>
+            <span>Reminders</span>
+        </div>
+        <div class="menu-item">
+            <i class="material-icons">edit</i>
+            <span>Edit labels</span>
+        </div>
+        <div class="menu-item">
+            <i class="material-icons">archive</i>
+            <span>Archive</span>
+        </div>
+        <div class="menu-item">
+            <i class="material-icons">delete</i>
+            <span>Trash</span>
+        </div>
+        
+        <div class="menu-footer">
+            <div class="footer-section">
+                <span><a href="https://ssl.gstatic.com/keep/licenses/web_client_licenses.txt">Open-source licenses</a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="note-input-container">
+            <div class="note-input">
+                <div class="note-input-header">
+                    <input type="text" placeholder="Title" class="note-title">                </div>
+                <div class="note-input-body">
+                    <textarea placeholder="Take a note..." class="note-textarea"></textarea>
+                </div>
+                <div class="note-input-footer">
+                    <div class="note-actions">
+                        <button class="icon-button small"><i class="material-icons">text_format</i></button>
+                        <button class="icon-button small"><i class="material-icons">palette</i></button>
+                        <button class="icon-button small"><i class="material-icons">add_alert</i></button>
+                        <button class="icon-button small"><i class="material-icons">person_add</i></button>
+                        <button class="icon-button small"><i class="material-icons">image</i></button>
+                        <button class="icon-button small"><i class="material-icons">archive</i></button>
+                        <button class="icon-button small"><i class="material-icons">more_vert</i></button>
+                        <button class="icon-button small"><i class="material-icons">undo</i></button>
+                        <button class="icon-button small"><i class="material-icons">redo</i></button>
+                    </div>
+                    <button class="close-button">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="createarea.jsx">
+</body>
+</html>
